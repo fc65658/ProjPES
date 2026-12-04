@@ -6,7 +6,7 @@ import java.nio.charset.StandardCharsets;
 /**
  * Executa comandos do sistema operativo.
  */
-public final class CommandExecutor {
+public final class CommandExecutor implements CommandRunner {
 
     /**
      * Executa um comando e recolhe o seu resultado.
@@ -14,6 +14,7 @@ public final class CommandExecutor {
      * @param command comando e respetivos argumentos
      * @return resultado da execução
      */
+    @Override
     public CommandResult execute(final String... command) {
         if (command == null) {
             throw new NullPointerException("O comando não pode ser null");
