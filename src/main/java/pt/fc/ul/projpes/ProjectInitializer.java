@@ -70,7 +70,9 @@ public final class ProjectInitializer {
 
                     <properties>
                         <maven.compiler.release>21</maven.compiler.release>
-                        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+                        <project.build.sourceEncoding>
+                            UTF-8
+                        </project.build.sourceEncoding>
                     </properties>
                 </project>
                 """.formatted(
